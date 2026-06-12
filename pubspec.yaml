@@ -1,0 +1,32 @@
+name: game_unduh_app
+description: "Projek Flutter Katalog Game AAA - Tugas Akhir Arya"
+publish_to: 'none'
+version: 1.0.0+1
+
+# Kode di bawah ini adalah pengaturan Environment
+# yang berfungsi untuk menentukan versi SDK Dart yang kompatibel dengan aplikasi ini.
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+# Kode di bawah ini adalah bagian Dependencies
+# Semua paket/library eksternal (termasuk supabase) digabung di satu tempat ini.
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  supabase_flutter: ^2.0.0 # 💡 Sudah digabung dengan aman di sini!
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# Kode di bawah ini adalah konfigurasi spesifik Flutter
+# yang berfungsi untuk mengaktifkan fitur desain Material dan mendaftarkan aset gambar.
+flutter:
+  uses-material-design: true
+
+  # Kode di bawah ini adalah pendaftaran folder Assets
+  # yang berfungsi agar aplikasi bisa membaca semua file gambar (.png/.jpg) yang kamu simpan di dalam folder assets/icons/.
+  assets:
+    - assets/icons/
